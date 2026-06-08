@@ -1,0 +1,2 @@
+# image_collector — stdlib only (urllib, json, re, pathlib)
+# 외부 의존성 없음: Python 3.10+ 표준 라이브러리로 동작
